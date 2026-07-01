@@ -3,7 +3,13 @@
 <head><title>Crawl QA F7 Sandbox - Home</title></head>
 <body>
 <h1>Crawl QA F7 Sandbox</h1>
-<p>This is the home page. It stays live for the whole test.</p>
+<p>This is the home page of the F7 QA sandbox site, used to manually verify the
+crawl removed-page misattribution fix. This page stays live for the entire
+test: before the first crawl, after page 3 is deleted, and after the second
+crawl runs. If the fix works correctly, this page should always show an
+"Unchanged" or "active" status in the Pages tab and should never be flagged
+as "Removed," even while a sibling page on this same site is deleted between
+crawls.</p>
 <ul>
 <li><a href="page2.html">Page 2</a></li>
 <li><a href="page3.html">Page 3 (will be deleted)</a></li>

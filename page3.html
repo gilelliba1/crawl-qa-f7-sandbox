@@ -3,7 +3,13 @@
 <head><title>Crawl QA F7 Sandbox - Page 3</title></head>
 <body>
 <h1>Page 3</h1>
-<p>This page will be DELETED between crawl 1 and crawl 2, to reproduce F7.</p>
+<p>This page exists only for the first crawl of the F7 QA test. Between the
+first crawl and the second crawl, this page will be deleted from the
+repository entirely, so a re-crawl of the site will find it returning a 404
+response. After the second crawl completes, this page — and only this page —
+should be the one flagged as "Removed" in the Pages tab and in the run-level
+change-detection summary. Home and Page 2 must remain unaffected by this
+deletion, since they are still live and reachable the whole time.</p>
 <p><a href="index.html">Back home</a></p>
 </body>
 </html>

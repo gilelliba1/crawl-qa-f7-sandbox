@@ -3,7 +3,12 @@
 <head><title>Crawl QA F7 Sandbox - Page 2</title></head>
 <body>
 <h1>Page 2</h1>
-<p>This page stays live for the whole test. Fact: the answer is 42.</p>
+<p>This page also stays live for the entire F7 QA test, the same as the home
+page. Fact for chat-grounding purposes: the answer to the sample question is
+42. This page and the home page are the two pages that must NOT be flagged
+as "Removed" after page 3 is deleted and the site is re-crawled. If either
+of these two still-live pages shows a "Removed" badge instead of page 3, the
+F7 misattribution bug has reproduced and the fix has not worked as intended.</p>
 <p><a href="index.html">Back home</a></p>
 </body>
 </html>
